@@ -11,16 +11,16 @@ The design of this site is inspired by [W3’s free portfolio website](https://t
 
 ## ✨ Tech Stack
 ### Content & Authoring
-* <img src="https://go-skill-icons.vercel.app/api/icons?i=md" height="18" /> **Markdown / MDX** — Written in GitHub-style Markdown via `.md` or `.mdx`
+* <img src="./public/icons/dark/md-dark.svg" height="18" /> **Markdown / MDX** — Written in GitHub-style Markdown via `.md` or `.mdx`
 ### Framework and Rendering
-* <img src="https://go-skill-icons.vercel.app/api/icons?i=astro" height="18" /> **Astro 5** — Static-first framework with partial hydration
+* <img src="./public/icons/dark/astro-dark.svg" height="18" /> **Astro 5** — Static-first framework with partial hydration
 ### Styling & UI
-* <img src="https://go-skill-icons.vercel.app/api/icons?i=tailwind" height="18" /> **Tailwind CSS** — Utility-first styling with `@tailwindcss/typography`
-* <img src="https://go-skill-icons.vercel.app/api/icons?i=shadcn" height="18" /> **shadcn/ui** — Reusable, accessible component primitives
+* <img src="./public/icons/dark/tailwind-dark.svg" height="18" /> **Tailwind CSS** — Utility-first styling with `@tailwindcss/typography`
+* <img src="./public/icons/dark/shadcn-dark.svg" height="18" /> **shadcn/ui** — Reusable, accessible component primitives
 ### Interactivity
-* <img src="https://go-skill-icons.vercel.app/api/icons?i=react" height="18" /> **React (Islands)** — Interactive components only where needed
+* <img src="./public/icons/dark/react-dark.svg" height="18" /> **React (Islands)** — Interactive components only where needed
 ### Language
-* <img src="https://go-skill-icons.vercel.app/api/icons?i=typescript" height="18" /> **TypeScript** — Type-safe UI and content logic
+* <img src="./public/icons/dark/typescript-dark.svg" height="18" /> **TypeScript** — Type-safe UI and content logic
 
 ---
 
