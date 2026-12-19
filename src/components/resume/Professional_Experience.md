@@ -4,23 +4,23 @@
 ## Experience
 
 ### KDE — GSoC’25 Contributor
-**June 2025 – Present · Remote**
+**June 2025 – Sep 2025 · Remote**
 
 - Submitted proposal and was accepted to develop gaming controller support in Plasma Desktop through **KWin**, addressing a long-standing system suspension issue and adding basic system navigation.
 - Implemented the solution using **C++**, **Qt Framework**, **CMake**, **KDE Frameworks**, and the **Linux Kernel Input Subsystem API**.
 - Collaborate closely with KDE/KWin maintainers and mentors throughout development lifecycles, participate in code reviews, technical discussions on Matrix channels, and publish public blog posts.
 
+<!-- --- -->
+
+<!-- ### Amazon Web Services — SDE DevOps, Innovation Engineering -->
+<!-- **Sep 2023 – June 2024 · Remote** -->
+
+<!-- - Developed and refactored multi-stage CI/CD pipelines, reducing pipeline execution time by **40%** (~30 min → ~18 min) and improving infrastructure maintainability using **CloudFormation**, **CDK**, **CodePipeline**, **TypeScript**, **ECS**, **EKS**, and **Docker**. -->
+<!-- - Built **15+ reusable CDK L3 constructs**, encapsulating resources such as VPN, S3, EC2, ECS, RDS, and networking for *Marshall* (internal web platform), significantly reducing configuration complexity and drift. -->
+
 ---
 
-### Amazon Web Services — SDE DevOps, Innovation Engineering
-**Sep 2023 – June 2024 · Remote**
-
-- Developed and refactored multi-stage CI/CD pipelines, reducing pipeline execution time by **40%** (~30 min → ~18 min) and improving infrastructure maintainability using **CloudFormation**, **CDK**, **CodePipeline**, **TypeScript**, **ECS**, **EKS**, and **Docker**.
-- Built **15+ reusable CDK L3 constructs**, encapsulating resources such as VPN, S3, EC2, ECS, RDS, and networking for *Marshall* (internal web platform), significantly reducing configuration complexity and drift.
-
----
-
-### Amazon Web Services — Solutions Architect (Intern → Associate)
+### Amazon Web Services — Solutions Architect Intern
 **Jan 2021 – Sep 2023 · Arlington, VA**
 
 - Created User Acceptance Test documentation, automated tests, and reporting for the **AWS Secure Environment Accelerator**, validating expected security controls using **Python**, `unittest`, and **Boto3**.
