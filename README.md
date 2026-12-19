@@ -11,16 +11,16 @@ The design of this site is inspired by [W3’s free portfolio website](https://t
 
 ## ✨ Tech Stack
 ### Content & Authoring
-* <img src="./public/icons/dark/markdown-dark.svg" height="24" /> **Markdown / MDX** — Written in GitHub-style Markdown via `.md` or `.mdx`
+* <img src="./public/icons/dark/markdown-dark.svg" height="28" /> **Markdown / MDX** — Written in GitHub-style Markdown via `.md` or `.mdx`
 ### Framework and Rendering
-* <img src="./public/icons/dark/astro-dark.svg" height="24" /> **Astro 5** — Static-first framework with partial hydration
+* <img src="./public/icons/dark/astro-dark.svg" height="28" /> **Astro 5** — Static-first framework with partial hydration
 ### Styling & UI
-* <img src="./public/icons/dark/tailwindcss-dark.svg" height="24" /> **Tailwind CSS** — Utility-first styling with `@tailwindcss/typography`
-* <img src="./public/icons/dark/shadcn-dark.svg" height="24" /> **shadcn/ui** — Reusable, accessible component primitives
+* <img src="./public/icons/dark/tailwindcss-dark.svg" height="28" /> **Tailwind CSS** — Utility-first styling with `@tailwindcss/typography`
+* <img src="./public/icons/dark/shadcn-dark.svg" height="28" /> **shadcn/ui** — Reusable, accessible component primitives
 ### Interactivity
-* <img src="./public/icons/dark/react-dark.svg" height="24" /> **React (Islands)** — Interactive components only where needed
+* <img src="./public/icons/dark/react-dark.svg" height="28" /> **React (Islands)** — Interactive components only where needed
 ### Language
-* <img src="./public/icons/dark/ts-dark.svg" height="24" /> **TypeScript** — Type-safe UI and content logic
+* <img src="./public/icons/dark/ts-dark.svg" height="28" /> **TypeScript** — Type-safe UI and content logic
 
 ---
 
