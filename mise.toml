@@ -1,0 +1,27 @@
+[tools]
+node = "22.24"
+
+[tasks.install]
+description= "Installs node dependencies"
+run = "npm ci"
+
+[tasks.dev]
+description= "Starts a local development server at http://localhost:4321"
+run = "npm run dev"
+
+[tasks.build]
+description= "Compiles and bundles site into static files inside the dist/ directory for production deployment."
+run = "npm run build"
+
+[tasks.preview]
+depends = ["build"]
+description= "Starts a local server to serve the built files from dist/ - allows testing production build locally before deploying. (Requires running build first.)"
+run= "astro preview"
+
+[tasks.docker]
+description = "Run the site inside a docker container"
+run = """
+docker build -t yorisoft-blog:local .
+docker rm -f yorisoft-web || true
+docker run -d --name yorisoft-web -p 8080:80 yorisoft-blog:local
+"""
