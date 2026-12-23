@@ -1,12 +1,12 @@
 ---
-import "../styles/global.css";
+import "../styles/global.css"
 // Component Imports
-import HomeLayout from "../layouts/Home.astro";
-import BlogPostCard from "../components/BlogPostCard.astro";
+import HomeLayout from "../layouts/Home.astro"
+import BlogPostCard from "../components/BlogPostCard.astro"
 
-import { getCollection } from "astro:content";
+import { getCollection } from "astro:content"
 // This looks into src/content/blog/
-const posts = await getCollection("blog");
+const posts = await getCollection("blog")
 
 // Full Astro Component Syntax:
 // https://docs.astro.build/basics/astro-components/
@@ -21,7 +21,7 @@ const posts = await getCollection("blog");
   {posts
     .toSorted((a, b) => b.data.date - a.data.date)
     .map((post) => {
-      const pubDate = post.data.date.toISOString().split("T")[0];
+      const pubDate = post.data.date.toISOString().split("T")[0]
 
       return (
         <BlogPostCard
@@ -33,7 +33,7 @@ const posts = await getCollection("blog");
           url={`/blog/${post.id.split("/")[0]}`}
           thumbnail={post.data.thumbnail}
         />
-      );
+      )
     })}
   <p slot="footer" class="flex items-center gap-2">
     Made wih ❤️ and <img class="w-8" src={`/icons/dark/astro-dark.svg`} />

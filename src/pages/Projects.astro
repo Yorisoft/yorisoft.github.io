@@ -1,12 +1,12 @@
 ---
-import "../styles/global.css";
+import "../styles/global.css"
 
 // Component Imports
-import ProjectsLayout from "../layouts/Projects.astro";
-import ProjectEntryCard from "../components/ProjectEntryCard.astro";
+import ProjectsLayout from "../layouts/Projects.astro"
+import ProjectEntryCard from "../components/ProjectEntryCard.astro"
 
-import { getCollection } from "astro:content";
-const projects = await getCollection("project");
+import { getCollection } from "astro:content"
+const projects = await getCollection("project")
 
 // Full Astro Component Syntax:
 // https://docs.astro.build/basics/astro-components/
@@ -21,7 +21,7 @@ const projects = await getCollection("project");
   {projects
     .toSorted((a, b) => b.data.date - a.data.date)
     .map((project) => {
-      const pubDate = project.data.date.toISOString().split("T")[0];
+      const pubDate = project.data.date.toISOString().split("T")[0]
 
       return (
         <ProjectEntryCard
@@ -34,7 +34,7 @@ const projects = await getCollection("project");
           thumbnail={project.data.thumbnail}
           technologies={project.data.technologies}
         />
-      );
+      )
     })}
   <p slot="footer" class="flex items-center gap-2">
     Made wih ❤️ and <img class="w-8" src={`/icons/dark/astro-dark.svg`} />

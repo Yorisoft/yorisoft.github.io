@@ -1,9 +1,9 @@
 ---
-import "../styles/global.css";
+import "../styles/global.css"
 
-import SideNav from "../components/SideNav.astro";
+import SideNav from "../components/SideNav.astro"
 
-const props = Astro.props;
+const props = Astro.props
 ---
 
 <html lang="en">
@@ -20,7 +20,7 @@ const props = Astro.props;
     <meta name="generator" content={Astro.generator} />
     <script is:inline>
       // Runs before page renders to prevent flash
-      document.documentElement.classList.add("dark");
+      document.documentElement.classList.add("dark")
     </script>
     <title>{props.title}</title>
   </head>

@@ -1,31 +1,31 @@
 ---
-import BlogLayout from "../../layouts/Blog.astro";
-import { getCollection } from "astro:content";
+import BlogLayout from "../../layouts/Blog.astro"
+import { getCollection } from "astro:content"
 
 // Required for static builds - tells Astro which pages to generate
 export async function getStaticPaths() {
-  const posts = await getCollection("blog");
+  const posts = await getCollection("blog")
   return posts.map((post) => {
     // post.id might be "1.kwin-project-week-1-2/index"
     // Extract just the folder name
-    const slug = post.id.split("/")[0]; // Astro 5.x uses 'id' not 'slug'
-    console.log(slug);
+    const slug = post.id.split("/")[0] // Astro 5.x uses 'id' not 'slug'
+    console.log(slug)
     return {
       params: { slug },
       props: { post }, // Pass the post as a prop to avoid fetching again
-    };
-  });
+    }
+  })
 }
 
 // Get the slug from URL params
-const { post } = Astro.props; // Handle case where post doesn't exist
+const { post } = Astro.props // Handle case where post doesn't exist
 
 if (!post) {
-  return Astro.redirect("/404");
+  return Astro.redirect("/404")
 }
 
 // Render the markdown content
-const { Content } = await post.render();
+const { Content } = await post.render()
 
 //const props = Astro.props;
 //const title = props.title;
