@@ -1,8 +1,8 @@
-import rss from "@astrojs/rss";
-import { getCollection } from "astro:content";
+import rss from "@astrojs/rss"
+import { getCollection } from "astro:content"
 
 export async function GET(context) {
-  const posts = await getCollection("blog");
+  const posts = await getCollection("blog")
 
   return rss({
     title: "Yorisoft.dev",
@@ -13,7 +13,7 @@ export async function GET(context) {
       authors: post.data.authors,
       pubDate: post.data.date,
       description: post.data.description,
-      link: `/blog/${post.id.split('/')[0]}`,
+      link: `/blog/${post.id.split("/")[0]}`,
     })),
-  });
+  })
 }

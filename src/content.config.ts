@@ -1,7 +1,7 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection, z } from "astro:content"
 
 const blog = defineCollection({
-  type: 'content',
+  type: "content",
   schema: z.object({
     title: z.string(),
     authors: z.string().array(),
@@ -10,10 +10,10 @@ const blog = defineCollection({
     url: z.string().optional(),
     thumbnail: z.string().optional(),
   }),
-});
+})
 
 const project = defineCollection({
-  type: 'content',
+  type: "content",
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),
@@ -22,8 +22,9 @@ const project = defineCollection({
     thumbnail: z.string(),
     technologies: z.string().array(),
   }),
-});
+})
 
 export const collections = {
-  blog, project
-};
+  blog,
+  project,
+}

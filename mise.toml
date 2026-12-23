@@ -25,3 +25,19 @@ docker build -t yorisoft-blog:local .
 docker rm -f yorisoft-web || true
 docker run -d --name yorisoft-web -p 8080:80 yorisoft-blog:local
 """
+
+[tasks."lint:check"]
+description= ""
+run= "npm run lint"
+
+[tasks."lint:fix"]
+description= ""
+run= "npm run lint:fix"
+
+[tasks."format:check"]
+description= "Format code with Prettier. CHECK ONLY"
+run= "npm run format:check"
+
+[tasks."format"]
+description= "Format code with Prettier."
+run= "npm run format"

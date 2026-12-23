@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect } from "react"
 import { Switch } from "@/components/ui/switch"
 
 function ThemeToggle() {
@@ -14,7 +14,7 @@ function ThemeToggle() {
     localStorage.setItem("theme", isDark ? "dark" : "light")
   }
 
-  return <Switch id="theme" className="" onClick={toggleTheme}/>
+  return <Switch id="theme" className="" onClick={toggleTheme} />
 }
 
 export default ThemeToggle
