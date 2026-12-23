@@ -1,68 +1,76 @@
 ---
-import '../styles/global.css';
+import "../styles/global.css";
 
-import SideNav from '../components/SideNav.astro';
+import SideNav from "../components/SideNav.astro";
 
 const props = Astro.props;
 ---
 
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width" />
-        <link rel="icon" type="image/svg+xml" href="/logoIcon.png" />
-        <link rel="alternate" type="application/rss+xml" title="Yorisoft.dev RSS Feed" href={new URL("rss.xml", Astro.site)} />
-        <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    integrity="sha512-..."
-    crossorigin="anonymous"
-    referrerpolicy="no-referrer"
-  />
-        <meta name="generator" content={Astro.generator} />
-        <script is:inline>
-            // Runs before page renders to prevent flash
-            document.documentElement.classList.add("dark")
-        </script>
-        <title>{props.title}</title>
-    </head>
-    <body>
-        <div class="flex h-screen bg-sidebar">
-            <!-- <slot name="side-panel"/> -->
-            <!-- <slot name="main"/> -->
-            <SideNav />
-            <div id="main-panel" class="flex flex-col items-center w-full h-full overflow-auto max-w-none prose prose-lg prose-neutral dark:prose-invert bg-background">
-                <div class="flex justify-center w-full text-5xl font-semibold gap-2 bg-destructive-foreground">
-                    <slot name="title" />
-                </div>
-				<div class="flex flex-rows w-11/12 pt-8 gap-16">
-                    <div class="" >
-                        <span class="" >
-                            <slot name="header" />
-                        </span>
-						<span class="" >
-                            <slot name="experience" />
-                        </span>
-                    </div>
-                    <div class="" >
-						<span class="" >
-                            <slot name="socials" />
-                        </span>
-                        <span class="" >
-                            <slot name="certs" />
-                        </span>
-                        <span class="" >
-                            <slot name="skills" />
-                        </span>
-                        <span class="" >
-                            <slot name="projects" />
-                        </span>
-                    </div>
-                </div>
-                <div class="flex justify-center w-full bg-destructive-foreground text-lg p-5">
-                    <slot name="footer"/>
-                </div>
-            </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/logoIcon.png" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Yorisoft.dev RSS Feed"
+      href={new URL("rss.xml", Astro.site)}
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <meta name="generator" content={Astro.generator} />
+    <script is:inline>
+      // Runs before page renders to prevent flash
+      document.documentElement.classList.add("dark");
+    </script>
+    <title>{props.title}</title>
+  </head>
+  <body>
+    <div class="flex h-screen bg-sidebar">
+      <!-- <slot name="side-panel"/> -->
+      <!-- <slot name="main"/> -->
+      <SideNav />
+      <div
+        id="main-panel"
+        class="flex flex-col items-center w-full h-full overflow-auto max-w-none prose prose-lg prose-neutral dark:prose-invert bg-background"
+      >
+        <div class="flex justify-center w-full text-5xl font-semibold gap-2 bg-destructive-foreground">
+          <slot name="title" />
         </div>
-    </body>
+        <div class="flex flex-rows w-11/12 pt-8 gap-16">
+          <div class="">
+            <span class="">
+              <slot name="header" />
+            </span>
+            <span class="">
+              <slot name="experience" />
+            </span>
+          </div>
+          <div class="">
+            <span class="">
+              <slot name="socials" />
+            </span>
+            <span class="">
+              <slot name="certs" />
+            </span>
+            <span class="">
+              <slot name="skills" />
+            </span>
+            <span class="">
+              <slot name="projects" />
+            </span>
+          </div>
+        </div>
+        <div class="flex justify-center w-full bg-destructive-foreground text-lg p-5">
+          <slot name="footer" />
+        </div>
+      </div>
+    </div>
+  </body>
 </html>

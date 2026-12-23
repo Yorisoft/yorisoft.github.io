@@ -1,43 +1,42 @@
 ---
-import '../styles/global.css';
+import "../styles/global.css";
 
 // Component Imports
-import ProjectsLayout from "../layouts/Projects.astro"
-import ProjectEntryCard from "../components/ProjectEntryCard.astro"
+import ProjectsLayout from "../layouts/Projects.astro";
+import ProjectEntryCard from "../components/ProjectEntryCard.astro";
 
 import { getCollection } from "astro:content";
-const projects = await getCollection('project');
+const projects = await getCollection("project");
 
 // Full Astro Component Syntax:
 // https://docs.astro.build/basics/astro-components/
 ---
 
-<ProjectsLayout slot="main" >
-    <pre slot="welcome_msg" class="text-3xl font-semibold -translate-x-25">
+<ProjectsLayout slot="main">
+  <pre slot="welcome_msg" class="text-3xl font-semibold -translate-x-25">
         <span class="text-blue-500">do</span> {'{'}
           <span class="text-[#4EC9B0]">Yorisoft</span>::<span class="text-[#DCDCAA]">things</span>();
         {'};'}
     </pre>
-    {projects
-        .toSorted((a, b) => b.data.date - a.data.date)
-        .map((project) => {
-        const pubDate = project.data.date
-          .toISOString()
-          .split("T")[0]; 
+  {projects
+    .toSorted((a, b) => b.data.date - a.data.date)
+    .map((project) => {
+      const pubDate = project.data.date.toISOString().split("T")[0];
 
-          return (
-            <ProjectEntryCard slot="project-posts" 
-                title={project.data.title}
-                pubDate={pubDate}
-                description={project.data.description}
-                url={`/project/${project.id.split('/')[0]}`}
-                projURL={project.data.url}
-                thumbnail={project.data.thumbnail}
-                technologies={project.data.technologies}
-            />
-          )
+      return (
+        <ProjectEntryCard
+          slot="project-posts"
+          title={project.data.title}
+          pubDate={pubDate}
+          description={project.data.description}
+          url={`/project/${project.id.split("/")[0]}`}
+          projURL={project.data.url}
+          thumbnail={project.data.thumbnail}
+          technologies={project.data.technologies}
+        />
+      );
     })}
-    <p slot="footer" class="flex items-center gap-2">
+  <p slot="footer" class="flex items-center gap-2">
     Made wih ❤️ and <img class="w-8" src={`/icons/dark/astro-dark.svg`} />
-    </p>
+  </p>
 </ProjectsLayout>

@@ -10,17 +10,27 @@ The design of this site is inspired by [W3’s free portfolio website](https://t
 ---
 
 ## ✨ Tech Stack
+
 ### Content & Authoring
-* <img src="./public/icons/dark/markdown-dark.svg" height="36" /> **Markdown / MDX** — Written in GitHub-style Markdown via `.md` or `.mdx`
+
+- <img src="./public/icons/dark/markdown-dark.svg" height="36" /> **Markdown / MDX** — Written in GitHub-style Markdown via `.md` or `.mdx`
+
 ### Framework and Rendering
-* <img src="./public/icons/dark/astro-dark.svg" height="36" /> **Astro 5** — Static-first framework with partial hydration
+
+- <img src="./public/icons/dark/astro-dark.svg" height="36" /> **Astro 5** — Static-first framework with partial hydration
+
 ### Styling & UI
-* <img src="./public/icons/dark/tailwindcss-dark.svg" height="36" /> **Tailwind CSS** — Utility-first styling with `@tailwindcss/typography`
-* <img src="./public/icons/dark/shadcn-dark.svg" height="36" /> **shadcn/ui** — Reusable, accessible component primitives
+
+- <img src="./public/icons/dark/tailwindcss-dark.svg" height="36" /> **Tailwind CSS** — Utility-first styling with `@tailwindcss/typography`
+- <img src="./public/icons/dark/shadcn-dark.svg" height="36" /> **shadcn/ui** — Reusable, accessible component primitives
+
 ### Interactivity
-* <img src="./public/icons/dark/react-dark.svg" height="36" /> **React (Islands)** — Interactive components only where needed
+
+- <img src="./public/icons/dark/react-dark.svg" height="36" /> **React (Islands)** — Interactive components only where needed
+
 ### Language
-* <img src="./public/icons/dark/ts-dark.svg" height="36" /> **TypeScript** — Type-safe UI and content logic
+
+- <img src="./public/icons/dark/ts-dark.svg" height="36" /> **TypeScript** — Type-safe UI and content logic
 
 ---
 
@@ -39,14 +49,14 @@ public/
 └── images/            # Static assets (thumbnails, media)
 ```
 
-* Blog content lives in `src/content/blog/.`
-* Static assets (including images) are served from `public/`
+- Blog content lives in `src/content/blog/.`
+- Static assets (including images) are served from `public/`
 
 ---
 
 ## 📝 Writing Blog Posts
 
-Blog posts are written in Markdown and validated using Astro Content Collections, which enforce required frontmatter fields at build time. 
+Blog posts are written in Markdown and validated using Astro Content Collections, which enforce required frontmatter fields at build time.
 
 ### frontmatter
 
@@ -56,7 +66,7 @@ Blog posts are written in Markdown and validated using Astro Content Collections
 title: string
 authors: array
 pubDate: ISO date
-description: string 
+description: string
 thumbnail: string
 url: string
 
@@ -68,7 +78,7 @@ date: ISO date
 description: string
 url: string
 thumbnail: string
-technologies: array 
+technologies: array
 ---
 
 // Example
@@ -89,7 +99,7 @@ date: 2025-01-10
 description: "foo"
 url: "foo.co"
 thumbnail: "/images/foo.png"
-technologies: 
+technologies:
     - js
     - nodejs
     - docker
@@ -99,10 +109,10 @@ technologies:
 
 Each post automatically:
 
-* Appears on the homepage
-* Is sorted by publish date
-* Gets its own route
-* Is included in the RSS feed
+- Appears on the homepage
+- Is sorted by publish date
+- Gets its own route
+- Is included in the RSS feed
 
 ---
 
@@ -128,7 +138,7 @@ Once subscribed, new posts will appear automatically in your reader.
 ## 🎨 Design Notes
 
 This site prioritizes cost efficiency, static generation, and SEO.
-  
+
 These requirements feed into one another. For cost efficiency, I focused on inexpensive hosting options. At the top of my list were **GitHub Pages (`github.io`)** and **AWS S3**. Both are affordable because they serve **static files directly to the client**—there’s no server-side compute or worker doing runtime rendering.
 
 Because of this, **static site generation (SSG)** became a key requirement. An SSG allows me to build the site using modern languages and frameworks—not just raw HTML and CSS—while still producing static HTML and CSS at the end. Those outputs can then be hosted easily on static hosting platforms.
@@ -140,6 +150,7 @@ This is where **Astro** really shines. It meets all of these requirements while 
 Check it out: **[https://astro.build](https://astro.build)**
 
 ---
+
 ## ❤️ Support Me
 
 If you find this site, the writing, or the open-source work behind it useful, consider supporting me.  

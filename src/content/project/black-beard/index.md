@@ -2,17 +2,18 @@
 title: "Black Beard"
 discourse: yorisoft
 authors:
-  -  yorisoft
+  - yorisoft
 date: 2017-04-22
 description: Care Taking App for Bearded Dragon Lizards built for  Android
 url: https://github.com/Yorisoft/Black-Beard
 thumbnail: https://m.media-amazon.com/images/I/41axBUKxNLL.png
-technologies: 
-    - java
-    - android
-    - firebase
-    - androidstudio 
+technologies:
+  - java
+  - android
+  - firebase
+  - androidstudio
 ---
+
 # 🦎 Black Beard: Lizard Care Taking Android App
 
 ![Android](https://m.media-amazon.com/images/I/6156EObZC3L.png)
@@ -55,19 +56,21 @@ All guidance in the app comes from extensive research and personal experience ca
 ## ✨ Features
 
 ### 📋 Pet Profile & Tracking
+
 Create a personalized profile and stay on top of important care activities:
 
-| Feature | Description |
-|--------|-------------|
-| Pet Profile | Store name, photo, age, weight, length, and gender |
-| Bath Tracking | Log baths and receive reminders |
-| Feeding Schedule | Track meals and diet routines |
-| Shedding Log | Monitor shedding cycles |
-| Bowel Movements | Track digestive health |
-| UVB Bulb Tracking | Get reminders for UVB replacement |
-| Vet Visit History | Record veterinary appointments |
+| Feature           | Description                                        |
+| ----------------- | -------------------------------------------------- |
+| Pet Profile       | Store name, photo, age, weight, length, and gender |
+| Bath Tracking     | Log baths and receive reminders                    |
+| Feeding Schedule  | Track meals and diet routines                      |
+| Shedding Log      | Monitor shedding cycles                            |
+| Bowel Movements   | Track digestive health                             |
+| UVB Bulb Tracking | Get reminders for UVB replacement                  |
+| Vet Visit History | Record veterinary appointments                     |
 
 ### 📚 Care Guide
+
 A pocket reference packed with essential knowledge:
 
 - Enclosure setup
@@ -83,6 +86,7 @@ A pocket reference packed with essential knowledge:
 - Extra tips including vet visits, lifespan expectations, and insect breeding
 
 ### 🎯 Designed for Real Owners
+
 - Onboarding slider for quick setup
 - Intuitive navigation
 - Offline access to care information
@@ -100,12 +104,12 @@ A pocket reference packed with essential knowledge:
 
 ## 🛠️ Built With
 
-- Language: Java  
-- Platform: Android (Min SDK 16 / Target SDK 25)  
-- Image Loading: Glide  
-- Analytics: Firebase  
-- UI: Material Design Components  
-- Data Storage: SharedPreferences  
+- Language: Java
+- Platform: Android (Min SDK 16 / Target SDK 25)
+- Image Loading: Glide
+- Analytics: Firebase
+- UI: Material Design Components
+- Data Storage: SharedPreferences
 
 ---
 
@@ -120,16 +124,17 @@ A pocket reference packed with essential knowledge:
 
 ## 📖 Resources & Credits
 
-- The Bearded Dragon  
-- BeardedDragon.org  
-- Bearded Dragon Care 101  
-- Pet Education  
+- The Bearded Dragon
+- BeardedDragon.org
+- Bearded Dragon Care 101
+- Pet Education
 
 **YouTube Channels**
-- Raising Reptiles  
-- Michel Behrends  
-- Earthling1984  
-- DaltonsDragons  
+
+- Raising Reptiles
+- Michel Behrends
+- Earthling1984
+- DaltonsDragons
 
 ---
 

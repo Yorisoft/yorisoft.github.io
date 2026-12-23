@@ -4,6 +4,7 @@
 ## Experience
 
 ### KDE — GSoC’25 Contributor
+
 **June 2025 – Sep 2025 · Remote**
 
 - Submitted proposal and was accepted to develop gaming controller support in Plasma Desktop through **KWin**, addressing a long-standing system suspension issue and adding basic system navigation.
@@ -21,6 +22,7 @@
 ---
 
 ### Amazon Web Services — Solutions Architect Intern
+
 **Jan 2021 – Sep 2023 · Arlington, VA**
 
 - Created User Acceptance Test documentation, automated tests, and reporting for the **AWS Secure Environment Accelerator**, validating expected security controls using **Python**, `unittest`, and **Boto3**.
@@ -31,6 +33,7 @@
 ---
 
 ### AthenaHealth — NE1 Intern, Platform Services
+
 **June 2020 – May 2021 · Watertown, MA**
 
 - Developed new infrastructure for **Okta authentication resources**, converting imperative JavaScript scripts into a declarative **Terraform**-based system.

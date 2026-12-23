@@ -1,8 +1,8 @@
 # Contributing
 
-Contributions are welcomed! 
-Concider opening an issue for questions or feature request.  
-  
+Contributions are welcomed!
+Concider opening an issue for questions or feature request.
+
 ## 📁 Project Structure
 
 ```text
@@ -17,9 +17,9 @@ public/
 └── images/            # Static assets (thumbnails, media)
 ```
 
-* Blog content lives in `src/content/blog/`
-* Static assets are served from `public/`
-* Image assets are served from `public/images`
+- Blog content lives in `src/content/blog/`
+- Static assets are served from `public/`
+- Image assets are served from `public/images`
 
 ---
 
@@ -35,11 +35,13 @@ This site is primarily personal, but you’re welcome to fork it for learning or
    ```bash
    git clone git@github.com:your-username/yorisoft.github.io.git
    ```
+
 3. Add the original repo as `upstream`:
 
    ```bash
    git remote add upstream git@github.com:Yorisoft/yorisoft.github.io.git
    ```
+
 4. Create a feature branch, commit your changes, and push to **your fork**
 5. Open a Pull Request targeting `yorisoft.github.io/main`
 

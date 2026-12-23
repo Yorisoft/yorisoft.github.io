@@ -2,7 +2,7 @@
 title: "GSoC'25 KWin Project Blog Post: Week 5-6"
 discourse: yorisoft
 authors:
-  -  yorisoft
+  - yorisoft
 date: 2025-10-03
 thumbnail: /images/kwin_plugin_gamepad_kcm.png
 SPDX-License-Identifier: CC-BY-SA-4.0
@@ -38,7 +38,7 @@ void GameController::handleEvdevEvent()
             if (m_usageCount == 0 || isTestEnvironment)
                 m_inputdevice->emulateInputDevice(ev);
 
-.. 
+..
 
 // EmulatedInputDevice
 void EmulatedInputDevice::emulateInputDevice(const input_event &ev)
@@ -93,7 +93,6 @@ void EmulatedInputDevice::evkeyMapping()
 
 ```
 
-
 ### Integration Test: Qt Test
 
 Part of the requirements for proposing significant contributions to `KWin` is creating integration test. This provides some assurance that things, like core functionality of the plugin, won't break so easily in the future as new code gets added. For testing KWin, uses the Qt Test Framework. Learning how to use the framework to create my own tests has been fairly simple and straightforward. Still, what exactly to test, and how to test it, was not so straightforward.
@@ -115,13 +114,11 @@ void testPointerMapping();
 
 I took a lot of inspiration from the `buttonrebind_test.cpp`.
 
-
 ### System Settings KCM
 
-It was agreed upon early on that this plugin would be opt-in, giving the user to enable and disable it when they choose. For that I created a KDE Control Module or KCM. Or better put, I built on the existing Game Controller KCM :) I added a new UI element, a toggle, for users to enable and disable the plugin. On the backend, I added a `Q_PROPERTY`, *`pluginEnabled`*, which is responsible for checking the `kwinrc` Plugin configs, and writing to them, in order to manage the state of this plugin. This is what it currently looks like (subject to change):
+It was agreed upon early on that this plugin would be opt-in, giving the user to enable and disable it when they choose. For that I created a KDE Control Module or KCM. Or better put, I built on the existing Game Controller KCM :) I added a new UI element, a toggle, for users to enable and disable the plugin. On the backend, I added a `Q_PROPERTY`, _`pluginEnabled`_, which is responsible for checking the `kwinrc` Plugin configs, and writing to them, in order to manage the state of this plugin. This is what it currently looks like (subject to change):
 
 ![game_controller_kcm](/images/kwin_plugin_gamepad_kcm.png)
-
 
 ### Handling Lizard Mode
 
@@ -145,31 +142,27 @@ During my testing, I discovered that Steam Deck shows up on the system as 5 diff
 
 ![game_controller_steamdeck_testing_2](/images/kwin_plugin_gamepad_steamdeck_testing_2.png)
 
-
 At the start of this project I had adopted a child. Some of you reading this post might have met my child. It's named ![Bug328987](https://bugs.kde.org/show_bug.cgi?id=328987). It had been drifting inside the KDE community some time, looking for someone to take care of it. But it never happened, and thus time just went on, and on.
 
 As some put it:
 
 > ![timonoj](https://bugs.kde.org/show_bug.cgi?id=328987#c39)
 > Wow this is an ELEVEN (!) year old bug.
-> 
+>
 > ![WS](https://bugs.kde.org/show_bug.cgi?id=328987#c68)
 > This issue is so old it can go to middle school.
-> 
+>
 > and my favorite
 >
 > ![Holmes](https://bugs.kde.org/show_bug.cgi?id=328987#c45)
 > Is there any hope that this bug will be fixed before the heat death of the universe?
 
-
 By the time I met Bug328987, it had been around for ≈12 years. But still! In the eyes of KDE, it was a young, bright eyed, workflow-breaking bug, like all the bugs out there, and it had potential to be fixed! After months of back and forth with mentors, living in KDE matrix server like it were my personal Discord server, and learning how to not do things in the code base - I'm proud to say gamecontroller plugin properly addresses Bug328987. Bringing to an end its more than a decade long journey. They grow up so fast.
-
 
 #### What’s next from here
 
 - Integration into Kwin Proper: "Draft" label has been removed from MR and is ready for review.
 - Final Fixes and Touch-up: Get Virtual Keyboard working, KCM toggle hot-plug, improve analog -> pointer emulation.
-
 
 #### Reference documentation
 
