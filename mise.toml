@@ -16,7 +16,7 @@ run = "npm run build"
 [tasks.preview]
 depends = ["build"]
 description= "Starts a local server to serve the built files from dist/ - allows testing production build locally before deploying. (Requires running build first.)"
-run= "astro preview"
+run= "npm run preview"
 
 [tasks.docker]
 description = "Run the site inside a docker container"
