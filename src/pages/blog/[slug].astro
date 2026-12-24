@@ -1,6 +1,6 @@
 ---
 import BlogLayout from "../../layouts/Blog.astro"
-import { getCollection } from "astro:content"
+import { getCollection, render } from "astro:content"
 
 // Required for static builds - tells Astro which pages to generate
 export async function getStaticPaths() {
@@ -25,7 +25,7 @@ if (!post) {
 }
 
 // Render the markdown content
-const { Content } = await post.render()
+const { Content } = await render(post)
 
 //const props = Astro.props;
 //const title = props.title;
