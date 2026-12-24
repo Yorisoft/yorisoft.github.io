@@ -10,23 +10,23 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7      # download your code
-      - uses: jdx/mise-action@v5       # install the Node version in mise.toml
-      - run: npm ci                    # install dependencies
+      - uses: actions/checkout@v7 # download your code
+      - uses: jdx/mise-action@v5 # install the Node version in mise.toml
+      - run: npm ci # install dependencies
       - run: npm run lint
       - run: npm run format:check
-      - run: npm run build             # creates dist/
+      - run: npm run build # creates dist/
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: dist                   # save dist/ for the next job
+          path: dist # save dist/ for the next job
 
   deploy:
-    needs: build                       # only if build passed
+    needs: build # only if build passed
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
-      pages: write                     # allowed to publish
-      id-token: write                  # lets Pages verify where it came from
+      pages: write # allowed to publish
+      id-token: write # lets Pages verify where it came from
     environment:
       name: github-pages
     steps:
