@@ -1,7 +1,7 @@
 // @ts-check
 
 import tailwindcss from "@tailwindcss/vite"
-import { unified } from '@astrojs/markdown-remark';
+import { unified } from "@astrojs/markdown-remark"
 import remarkDirective from "remark-directive"
 import remarkAlert from "remark-github-beta-blockquote-admonitions"
 import { defineConfig } from "astro/config"
