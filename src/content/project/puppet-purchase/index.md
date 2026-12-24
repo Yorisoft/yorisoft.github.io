@@ -45,7 +45,7 @@ To run these scripts, setting up an online account with one of the retailers is 
 
 To run these script use [node.js](https://nodejs.org/en/) in order to install the required node modules. Navigate to the project directory and install npm.
 
-```node
+```bash
 npm i
 ```
 
@@ -55,7 +55,7 @@ Because of the way that the environment variables are defined, a version of [WSL
 
 Once npm finishes installing all the required node modules, the scripts are ready to go! Try filling out the necessary account info in _**scripts/< bot >/userInfo/.env.userInfo**_, then running one of the bots to see it in action.
 
-```node
+```bash
 npm run target-bot
 ```
 
@@ -67,7 +67,7 @@ Running one of the bot-tests is the best way of making sure that the program is 
 
 When running the bot-tests, test-user information will need to be added as environment variables instead of being added to _**env.userInfo**_ file. This is the list of all test-user variable
 
-```node
+```bash
 export TEST_USER_EMAIL= \
     TEST_USER_PASSW= \
     TEST_USER_INBOX_PASSW= \
@@ -87,7 +87,7 @@ We find it easier to export all of the variables, and just change the TEST_USER_
 
 Alternatively, you can run the program inside a docker container. Use the _**Dockerfile**_ provided to make a docker image and then run it inside a docker container.
 
-```node
+```bash
 docker build -t puppet-purchase .
 docker run -p 5901:5901 -d puppet-purchase
 ```
@@ -96,7 +96,7 @@ docker run -p 5901:5901 -d puppet-purchase
 
 Use [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) to look inside the container and view the process. By default it is running on port 5901. Feel free to change the default port by editing the -p flag and the _**Dockerfile**_
 
-```node
+```bash
 # Inside Dockerfile, add this
 EXPOSE [new_port_number]
 ```
