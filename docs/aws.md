@@ -13,27 +13,28 @@ A copy of my blog is also deplyed on AWS, served from a private S3 bucket throug
 5. CloudFront returns the file to the user.
 
 ## AWS Services and why they exist
- 
-- <img src="../public/icons/aws/s3.svg" height="36" />  **Simple Storage Service (S3):**  
-  - A cloud object storage service that lets users store and retrieve virtually any amount of data, like photos and backups, over the web on a pay-as-you-go basis.
-  - A static site needs file storage, not a server so the project uses S3 to stores the built files from `dist/`. 
 
-- <img src="../public/icons/aws/cloudfront.svg" height="36" /> **CloudFront:** 
+- <img src="../public/icons/aws/s3.svg" height="36" /> **Simple Storage Service (S3):**
+  - A cloud object storage service that lets users store and retrieve virtually any amount of data, like photos and backups, over the web on a pay-as-you-go basis.
+  - A static site needs file storage, not a server so the project uses S3 to stores the built files from `dist/`.
+
+- <img src="../public/icons/aws/cloudfront.svg" height="36" /> **CloudFront:**
   - A content delivery network (CDN). It speeds up the delivery of websites, APIs, video, and files by caching and routing traffic through edge locations closer to end users.
-  -  Used to cache the website at endge locations worldwide. Provides HTTPS and keeps content close to visitors for fast delivery. 
+  - Used to cache the website at endge locations worldwide. Provides HTTPS and keeps content close to visitors for fast delivery.
+
 <!-- - <img src="./public/icons/aws/cloudfront.svg" height="36" /> **Origin Access Control**: -->
 <!--   - Signs CloudFront's requests to S3 -->
 <!--   - Lets the bucket stay private -->
 
-- <img src="../public/icons/aws/cloudfront-functions.svg" height="36" /> **CloudFront Function:** 
+- <img src="../public/icons/aws/cloudfront-functions.svg" height="36" /> **CloudFront Function:**
   - A CloudFront feature that lets users run lightweight JavaScript code directly at AWS edge locations to modify requests, responses, and connections with submillisecond startup times.
   - Adds `index.html` to folder URLs. A private S3 bucket doesn't do this itself.
 
-- <img src="../public/icons/aws/acm.svg" height="36" /> **AWS Cerficate Manager (ACM):** 
+- <img src="../public/icons/aws/acm.svg" height="36" /> **AWS Cerficate Manager (ACM):**
   - A service that creates, stores, renews, imports, and exports SSL/TLS X.509 certificates to encrypt traffic in transit across public websites and internal networks.
   - Used to obtain a TLS certificate for `aws.yorisoft.dev`. CloudFront requires its certificates in this region.
-  
-- <img src="../public/icons/aws/budgets.svg" height="36" /> **Budgets:** 
+
+- <img src="../public/icons/aws/budgets.svg" height="36" /> **Budgets:**
   - A suite of tools and features AWS provides to pay invoices, track usage, forecast spend, and optimize cloud costs
   - Used to create a Budget - a custom cost tracking rule and threshold that monitors AWS spending, and send email alerts.
 
