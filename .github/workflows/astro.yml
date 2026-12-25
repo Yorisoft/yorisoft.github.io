@@ -18,7 +18,7 @@ jobs:
           path: dist # save dist/ for the next job
 
   deploy:
-    needs: build 
+    needs: build
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
