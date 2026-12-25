@@ -1,0 +1,27 @@
+---
+import "../styles/global.css"
+// Component Imports
+import HomeLayout from "../layouts/Home.astro"
+import BlogPostCard from "../components/BlogPostCard.astro"
+
+import { getCollection } from "astro:content"
+// This looks into src/content/blog/
+const posts = await getCollection("blog")
+
+// Full Astro Component Syntax:
+// https://docs.astro.build/basics/astro-components/
+---
+
+<HomeLayout slot="main" title="Yorisoft.dev">
+  <pre slot="welcome_msg" class="text-3xl font-semibold -translate-x-25">
+        <span class="text-blue-500">do</span> {'{'}
+          <span class="text-[#4EC9B0]">Yorisoft</span>::<span class="text-[#DCDCAA]">things</span>();
+        {'};'}
+    </pre>
+  <p slot="blog-posts" class="flex items-center">
+    PAGE NOT FOUND
+  </p>
+  <p slot="footer" class="flex items-center gap-2">
+    Made wih ❤️ and <img class="w-8" src={`/icons/dark/astro-dark.svg`} />
+  </p>
+</HomeLayout>
