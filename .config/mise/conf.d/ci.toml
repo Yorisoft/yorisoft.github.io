@@ -3,7 +3,7 @@
 [tasks."ci:build"]
 description= "Format code with Prettier."
 run= """
-npm run ci
+npm ci
 npm run lint
 npm run format:check
 npm run build
