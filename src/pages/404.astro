@@ -1,15 +1,6 @@
 ---
 import "../styles/global.css"
-// Component Imports
 import HomeLayout from "../layouts/Home.astro"
-import BlogPostCard from "../components/BlogPostCard.astro"
-
-import { getCollection } from "astro:content"
-// This looks into src/content/blog/
-const posts = await getCollection("blog")
-
-// Full Astro Component Syntax:
-// https://docs.astro.build/basics/astro-components/
 ---
 
 <HomeLayout slot="main" title="Yorisoft.dev">
