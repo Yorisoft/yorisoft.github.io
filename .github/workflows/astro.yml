@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: jdx/mise-action@v5 # install the Node version in mise.toml
-      - run: mise run ci
+      - run: mise run ci:build
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist # save dist/ for the next job

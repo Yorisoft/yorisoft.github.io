@@ -17,4 +17,3 @@ depends = ["lint:*"]
 [tasks."lint:fix"]
 description= "Run the linter."
 run= "npm run lint:fix"
-

@@ -1,6 +1,6 @@
 ##@ CI/CD 
 
-[tasks."ci"]
+[tasks."ci:build"]
 description= "Format code with Prettier."
 run= """
 npm run ci
