@@ -1,0 +1,10 @@
+##@ CI/CD 
+
+[tasks."ci"]
+description= "Format code with Prettier."
+run= """
+npm run ci
+npm run lint
+npm run format:check
+npm run build
+"""
