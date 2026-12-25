@@ -1,7 +1,7 @@
 ##@ CI/CD 
 
 [tasks."ci:build"]
-description= "Format code with Prettier."
+description= "Run CI build steps."
 run= """
 npm ci
 npm run lint
