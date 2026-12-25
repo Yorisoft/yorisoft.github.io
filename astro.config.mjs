@@ -8,7 +8,7 @@ import { defineConfig } from "astro/config"
 import react from "@astrojs/react"
 
 export default defineConfig({
-  site: "http://blog.yorisoft.dev/",
+  site: "https://blog.yorisoft.dev/",
   vite: {
     plugins: [tailwindcss()],
   },

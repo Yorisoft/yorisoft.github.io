@@ -1,0 +1,18 @@
+##@ Lint and Formatting
+
+[tasks.format]
+description= "Run all format task."
+alias = ["fmt"]
+depends = ["format:*"]
+
+[tasks."format:misc"]
+description= "Format code with Prettier."
+run= "npm run format"
+
+[tasks.lint]
+description= "Run all lint task."
+depends = ["lint:*"]
+
+[tasks."lint:fix"]
+description= "Run ESLint."
+run= "npm run lint:fix"
