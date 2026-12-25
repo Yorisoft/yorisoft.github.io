@@ -2,7 +2,7 @@
 
 A copy of my blog is also deplyed on AWS, served from a private S3 bucket through CloudFront. The main site stays on GitHub Pages.
 
-![Architecture diagram](./aws.yorisoft-blog-architecture-diagram.svg)
+![Architecture diagram](./aws.yorisoft.dev-architecture-diagram.svg)
 
 ## Flow of data & user request:
 
@@ -23,7 +23,7 @@ A copy of my blog is also deplyed on AWS, served from a private S3 bucket throug
 <!-- - <img src="./public/icons/aws/cloudfront.svg" height="36" /> **Origin Access Control**: -->
 <!--   - Signs CloudFront's requests to S3 -->
 <!--   - Lets the bucket stay private -->
-- <img src="../public/icons/aws/cloudfront-function.svg" height="36" /> **CloudFront Function**:
+- <img src="../public/icons/aws/cloudfront-functions.svg" height="36" /> **CloudFront Function**:
   - A CloudFront feature that lets users run lightweight JavaScript code directly at AWS edge locations to modify requests, responses, and connections with submillisecond startup times.
   - Adds `index.html` to folder URLs. A private S3 bucket doesn't do this itself.
 - <img src="../public/icons/aws/acm.svg" height="36" /> **AWS Cerficate Manager (ACM)**:
