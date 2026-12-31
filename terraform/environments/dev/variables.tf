@@ -34,6 +34,33 @@ variable "cloudfront_tags" {
   }
 }
 
+variable "oac_name" {
+  description = "Name of Origin Access Control attached to Cloudfront for S3 access"
+  type = string
+  default = "default-oac"
+}
+
+variable "cloudfront_function_name" {
+  description = "Name of cloudfront function"
+  type = string
+  default = "add-index-html"
+}
+
+variable "cloudfront_function_code_path" {
+  description = "Path of cloudfront function code"
+  type = string
+  default = "add_index.js"
+}
+
+variable "cloudfront_function_tags" {
+  description = "A map of tags to assign to AWS Cloudfront function resource"
+  type = map(string)
+  default = {
+    Name        = "yorisoft-blog"
+    Environment = "dev"
+  }
+}
+
 variable "acm_tags" {
   description = "A map of tags to assign to AWS ACM resource"
   type = map(string)

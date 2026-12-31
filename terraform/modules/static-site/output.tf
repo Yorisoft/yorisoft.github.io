@@ -1,41 +1,41 @@
-output "site_bucket_name" {
-  value = aws_s3_bucket.site_bucket.id
+output "bucket_name" {
+  value = aws_s3_bucket.bucket.id
 }
 
-output "site_bucket_domain_name" {
-  value = aws_s3_bucket.site_bucket.bucket_domain_name
+output "bucket_domain_name" {
+  value = aws_s3_bucket.bucket.bucket_domain_name
 }
 
-output "site_bucket_arn" {
-  value = aws_s3_bucket.site_bucket.arn
+output "bucket_arn" {
+  value = aws_s3_bucket.bucket.arn
 }
 
-output "site_bucket_region" {
-  value = aws_s3_bucket.site_bucket.bucket_region
+output "bucket_region" {
+  value = aws_s3_bucket.bucket.bucket_region
 }
 
-output "blog_distribution_id" {
-  value = aws_cloudfront_distribution.blog_distribution.id
+output "distribution_id" {
+  value = aws_cloudfront_distribution.distribution.id
 }
 
-output "blog_distribution_domain_name" {
-  value = aws_cloudfront_distribution.blog_distribution.domain_name
+output "distribution_domain_name" {
+  value = aws_cloudfront_distribution.distribution.domain_name
 }
 
-output "blog_distribution_arn" {
-  value = aws_cloudfront_distribution.blog_distribution.arn
+output "distribution_arn" {
+  value = aws_cloudfront_distribution.distribution.arn
 }
 
-output "blog_distribution_status" {
-  value = aws_cloudfront_distribution.blog_distribution.status
+output "distribution_status" {
+  value = aws_cloudfront_distribution.distribution.status
 }
 
-output "cloudfront_add_index_function_arn" {
-  value = aws_cloudfront_function.add_index_function.arn
+output "cloudfront_function_arn" {
+  value = aws_cloudfront_function.cf_function.arn
 }
 
-output "cloudfront_add_index_function_status" {
-  value = aws_cloudfront_function.add_index_function.status
+output "cloudfront_function_status" {
+  value = aws_cloudfront_function.cf_function.status
 }
 
 output "acm_cert_domain_name" {

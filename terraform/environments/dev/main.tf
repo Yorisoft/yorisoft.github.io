@@ -27,5 +27,9 @@ module "static_site" {
   custom_domain   = var.custom_domain
   s3_origin_id    = var.s3_origin_id
   cloudfront_tags = var.cloudfront_tags
+  cloudfront_function_name = var.cloudfront_function_name
+  cloudfront_function_code_path = var.cloudfront_function_code_path
+  cloudfront_function_tags = var.cloudfront_function_tags
+  oac_name = var.oac_name
   acm_tags = var.acm_tags
 }
