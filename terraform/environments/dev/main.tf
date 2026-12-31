@@ -5,6 +5,11 @@ terraform {
       version = "~> 6.0"
     }
   }
+  backend "s3" {
+    bucket = var.backend_bucket
+    key    = var.backend_key
+    region = var.backend_region
+  }
 }
 
 # Configure the AWS Provider

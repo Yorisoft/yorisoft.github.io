@@ -69,3 +69,21 @@ variable "acm_tags" {
     Environment = "dev"
   }
 }
+
+variable "backend_bucket" {
+  description = "Name of S3 bucket for storing .tfstate files (Terraform backend)"
+  type = string
+  default = "tfstate-449689169142-us-east-1-an"
+}
+
+variable "backend_key" {
+  description = "Path to .tfstate file stored inside of S3 bucket (Terraform backend)"
+  type = string
+  default = "blog/terraform.tfstate"
+}
+
+variable "backend_region" {
+  description = "Region of S3 bucket (Terraform backend)"
+  type = string
+  default = "us-east-1"
+}
