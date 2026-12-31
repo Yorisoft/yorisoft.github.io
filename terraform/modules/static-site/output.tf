@@ -38,3 +38,19 @@ output "cloudfront_add_index_function_status" {
   value = aws_cloudfront_function.add_index_function.status
 }
 
+output "acm_cert_domain_name" {
+  value = aws_acm_certificate.acm_cert.domain_name
+}
+
+output "acm_cert_domain_validation_options" {
+  value = aws_acm_certificate.acm_cert.domain_validation_options
+}
+
+output "acm_cert_status" {
+  value = aws_acm_certificate.acm_cert.status
+}
+
+output "acm_cert_type" {
+  value = aws_acm_certificate.acm_cert.type
+}
+

@@ -21,3 +21,8 @@ variable "cloudfront_tags" {
   description = "A map of tags to assign to AWS Cloudfront resource"
   type = map(string)
 }
+
+variable "acm_tags" {
+  description = "A map of tags to assign to AWS ACM resource"
+  type = map(string)
+}

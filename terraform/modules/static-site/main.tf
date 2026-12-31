@@ -91,7 +91,7 @@ resource "aws_cloudfront_distribution" "blog_distribution" {
   comment             = "Cloudfront distrabution for static website"
   default_root_object = "index.html"
 
-  # aliases = ["mysite.${local.my_domain}", "yoursite.${local.my_domain}"]
+  aliases = [var.custom_domain]
 
   default_cache_behavior {
     allowed_methods  = ["GET", "HEAD"]
@@ -119,9 +119,8 @@ resource "aws_cloudfront_distribution" "blog_distribution" {
   tags = var.cloudfront_tags
 
   viewer_certificate {
-    cloudfront_default_certificate = true
-    # acm_certificate_arn = data.aws_acm_certificate.my_domain.arn
-    # ssl_support_method  = "sni-only"
+    acm_certificate_arn = aws_acm_certificate_validation.cert_validation.certificate_arn
+    ssl_support_method  = "sni-only"
   }
 
   custom_error_response {
@@ -144,3 +143,19 @@ resource "aws_cloudfront_function" "add_index_function" {
   publish = true
   code    = file("${path.module}/add_index.js")
 }
+
+resource "aws_acm_certificate" "acm_cert" {
+  domain_name       = var.custom_domain
+  validation_method = "DNS"
+
+  tags = var.acm_tags
+
+  lifecycle {
+    create_before_destroy = true
+  }
+}
+
+resource "aws_acm_certificate_validation" "cert_validation" {
+  certificate_arn         = aws_acm_certificate.acm_cert.arn
+}
+

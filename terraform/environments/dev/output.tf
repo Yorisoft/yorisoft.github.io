@@ -38,3 +38,19 @@ output "cloudfront_add_index_function_status" {
   value = module.static_site.cloudfront_add_index_function_status
 }
 
+output "acm_cert_domain_name" {
+  value = module.static_site.acm_cert_domain_name
+}
+
+output "acm_cert_domain_validation_options" {
+  value = module.static_site.acm_cert_domain_validation_options
+}
+
+output "acm_cert_status" {
+  value = module.static_site.acm_cert_status
+}
+
+output "acm_cert_type" {
+  value = module.static_site.acm_cert_type
+}
+

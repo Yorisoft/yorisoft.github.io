@@ -34,3 +34,11 @@ variable "cloudfront_tags" {
   }
 }
 
+variable "acm_tags" {
+  description = "A map of tags to assign to AWS ACM resource"
+  type = map(string)
+  default = {
+    Name        = "yorisoft-blog"
+    Environment = "dev"
+  }
+}
