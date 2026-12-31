@@ -163,38 +163,3 @@ resource "aws_acm_certificate" "acm_cert" {
 resource "aws_acm_certificate_validation" "cert_validation" {
   certificate_arn         = aws_acm_certificate.acm_cert.arn
 }
-
-moved {
-  from = aws_s3_bucket.site_bucket
-  to  = aws_s3_bucket.bucket
-}
-
-moved {
-  from = aws_cloudfront_distribution.blog_distribution
-  to  = aws_cloudfront_distribution.distribution
-}
-
-moved {
-  from = aws_cloudfront_function.add_index_function
-  to  = aws_cloudfront_function.cf_function
-}
-
-moved {
-  from = aws_s3_bucket_ownership_controls.site_bucket_ownership_controls
-  to  = aws_s3_bucket_ownership_controls.bucket_ownership_controls
-}
-
-moved {
-  from = aws_s3_bucket_policy.site_bucket_cloudfront_access_policy
-  to = aws_s3_bucket_policy.bucket_cloudfront_access_policy
-}
-
-moved {
-  from = aws_s3_bucket_server_side_encryption_configuration.site_bucket_server_side_encryption
-  to = aws_s3_bucket_server_side_encryption_configuration.bucket_server_side_encryption
-}
-
-moved {
-  from = aws_s3_bucket_public_access_block.site_bucket_public_access
-  to = aws_s3_bucket_public_access_block.bucket_public_access
-}
